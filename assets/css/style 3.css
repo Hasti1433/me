@@ -1,0 +1,110 @@
+:root {
+    /* color */
+    --body-bgcolo: #131313;
+    --cont-li: rgba(255, 255, 255, 0.5);
+    --cont-li-hov: #ffffff;
+    --main-bg: rgb(31, 31, 31);
+    --main-img-bg: #0d6efd;
+    --toyebox: gray;
+    --main-dakhel:rgb(27, 27, 27);
+    --main__box: rgba(255, 255, 255, 0.65);
+}
+/* menu bala */
+.container__li #khaneh{
+    color: var(--cont-li);
+}
+.container__li :hover .container__a {
+    color: var(--cont-li-hov);
+}
+#bb{
+    color:var(--cont-li-hov);
+}
+/* main */
+#main__main4{
+    width: 25.2em;
+    height: 28em;
+    margin-right: 110px;
+    margin-right: 200px;
+    margin-top: 60px;
+}
+#main__main4__imgg{
+    width: 23.2em;
+    height: 19em;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
+#main__main4__text__aa{
+    margin-right: 340px;
+}
+/* sarfasl */
+.sarfasl{
+    display: flex;
+    flex-direction: row;
+ position: absolute;
+    margin-right: 470px;
+}
+.sarfasl__img{
+    width: 3.5em;
+    height: 3.5em;
+    margin-right: 310px;
+    margin-top: 100px;
+}
+.sarfasl__p{
+    color: var(--cont-li-hov);
+    font-size: 8em;
+    margin-top: 50px;
+    margin-right: 10px;
+    margin-left: -310px;
+    margin-bottom: 20px;
+}
+/* main44 */
+#main__main44{
+    width: 25.2em;
+    height: 28em;
+    margin-right: 625px;
+    margin-top: 200px;
+}
+/* main444 */
+#main__main444{
+    width: 25.2em;
+    height: 28em;
+    margin-right: 1050px;
+    margin-top: 200px;
+}
+/* main4444 */
+#main__main4444{
+    width: 25.2em;
+    height: 28em;
+    margin-right: 625px;
+    margin-top: 670px;
+}
+/* main44444 */
+#main__main44444{
+    width: 25.2em;
+    height: 28em;
+    margin-right: 1050px;
+    margin-top: 670px;
+}
+.main2{
+    margin-bottom: 1230px;
+}
+/* main2 */
+#main__main1{
+    width: 25.2em;
+    height: 36.75em;
+    margin-right: 200px;
+    margin-top: 530px;
+}
+#main__main4__imggg{
+    width: 23em;
+    height: 28em;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+    margin-right: 20px;
+}
